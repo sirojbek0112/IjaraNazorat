@@ -1,0 +1,6 @@
+{
+  "name": "IjaraNazorat",
+  "description": "O‘zbekiston bo‘ylab ijara uylarini topish, xaritada ko‘rish, narxlarni solishtirish va xavfsiz ijara qilish uchun interaktiv PropTech platformasi (demo).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
